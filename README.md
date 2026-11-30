@@ -1,13 +1,45 @@
-**💰 Calculadora e Classificador Salarial em Python
+<div align="center">
 
-Script modular em Python desenvolvido para praticar operações aritméticas, entrada de dados do usuário (`input`) e tomada de decisão com estruturas condicionais (`if`, `elif`, `else`).
+# 💰 Calculadora de Salário Imaginável (`CLI`)
 
-## 🎯 Objetivo do Projeto
-Separar responsabilidades em funções independentes (`def` e `return`), processar valores numéricos fornecidos via terminal e classificar o resultado final em diferentes faixas salariais.
+**Script simples em Python para calcular um valor salarial a partir de três entradas e classificar a faixa no terminal.**
 
-## 🛠️ Conceitos Aplicados
-- **Modularização (`def` / `return`):** Divisão clara entre o cálculo matemático (`calculo`), a regra de classificação (`contas`) e o fluxo principal (`main`).
-- **Entrada e Conversão de Dados (`float(input())`):** Captura de valores decimais inseridos pelo usuário.
-- **Estruturas Condicionais (`if` / `elif` / `else`):** Avaliação de faixas salariais (`>= 5000`, `>= 3500` e `< 3500`).
-- **Formatação de Strings (*f-strings*):** Exibição organizada dos valores monetários.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CLI](https://img.shields.io/badge/Interface-CLI-2EA44F?style=for-the-badge&logo=gnubash&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-007EC6?style=for-the-badge)
 
+</div>
+
+---
+
+## 📌 Sobre o Projeto
+
+Script em Python (biblioteca padrão, terminal) organizado em funções (`calculo`, `contas` e `main`) para calcular `(valor1 + valor2) * valor3` e classificar o resultado conforme faixas salariais.
+
+---
+
+## ⚙️ Funcionalidades
+
+| Recurso | Descrição |
+| :--- | :--- |
+| **🧮 Calcular Valor (`calculo`)** | Soma `valor1` e `valor2` e multiplica por `valor3`. |
+| **📊 Classificar Faixa (`contas`)** | Avalia `salario` com `if`, `elif` e `else` (`>= 5000`, `>= 3500` ou menor) e retorna a mensagem. |
+| **🔄 Fluxo Principal (`main`)** | Lê os três valores, chama `calculo()` e `contas()` e exibe o resultado no terminal. |
+
+---
+
+## 🧠 Conceitos e Recursos da Linguagem
+
+- **🧩 Funções (`def`) e Retorno (`return`):** modularização em `calculo`, `contas` e `main`.
+- **🔢 Tipo `float`:** conversão de entradas de texto para números decimais.
+- **🧮 Operadores:** soma (`+`), multiplicação (`*`), parênteses `()` e comparação (`>=`).
+- **🔀 Condicionais:** `if`, `elif` e `else`.
+- **💬 Entrada e Saída:** `input()`, `print()` e f-strings (`f"..."`).
+
+---
+
+## 🚀 Como Executar
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/seu-usuario/calculadora-salario-imaginavel.git](https://github.com/seu-usuario/calculadora-salario-imaginavel.git)
